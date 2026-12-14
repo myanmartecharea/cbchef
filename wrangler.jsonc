@@ -2,6 +2,7 @@
   "name": "cyberchef",
   "compatibility_date": "2026-12-14",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    "not_found_handling": "single-page-application"
   }
 }
